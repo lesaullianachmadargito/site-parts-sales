@@ -1,0 +1,9 @@
+kode,nama,usaha,unit,jam_per_unit_bulan,jarak_jam
+P01,Bara Lintas Utara,Tambang batu bara,46,520,1.2
+P02,Karya Gali Mandiri,Kontraktor tambang,38,540,1.5
+P03,Meratus Angkut,Kontraktor angkutan,52,460,2.0
+P04,Tirta Mineral,Tambang mineral,24,480,3.5
+P05,Sawit Hulu Makmur,Perkebunan dan pabrik sawit,18,260,2.5
+P06,Jalan Raya Borneo,Konstruksi jalan,21,300,1.8
+P07,Hutan Lestari Jaya,Kehutanan,15,280,4.0
+P08,Dermaga Curah Timur,Pelabuhan curah,12,410,1.0

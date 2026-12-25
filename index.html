@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rak Site: penjualan dan stok suku cadang di lokasi tambang</title>
+<meta name="description" content="Studi penjualan satu site suku cadang alat berat dengan data simulasi: mengapa target meleset, stok mana yang perlu ditambah, dan sampai mana harga boleh turun.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Semi+Condensed:wght@600;800&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="merek" href="#/temuan">Rak Site</a><nav aria-label="Bagian"><a href="#/temuan">Temuan</a><a href="#/stok">Stok</a><a href="#/tawar">Negosiasi</a><a href="#/pelanggan">Pelanggan</a><a href="#/dibuat">Cara dibuat</a></nav></header>
+<main>
+<section id="temuan">
+  <h1>Target meleset 10%. Yang lebih banyak merugikan adalah rak kosong, bukan harga.</h1>
+  <p class="lead">Satu site menjual 64 jenis suku cadang alat berat ke 8 pelanggan. Dalam 47 minggu, penjualan senilai <b id="nStok"></b> lepas karena barangnya tidak ada, dan <b id="nHarga"></b> lepas karena harga.</p>
+  <figure><figcaption>Setiap baris satu barang, setiap kolom satu minggu. Makin gelap, makin lama raknya kosong pada minggu itu.</figcaption><div id="rak" class="gulir"></div><div id="skala"></div></figure>
+  <div class="dua">
+    <div><h2>Diskon 5% menurunkan laba 15%</h2><p>Permintaan yang sama saya jalankan ulang dengan empat pilihan, masing-masing 40 kali. Diskon memang menyelamatkan sebagian penawaran, tetapi potongannya berlaku untuk semua barang yang sebenarnya tetap akan dibeli.</p><p>Menata ulang stok dengan modal yang sama menaikkan laba 1,7%. Kenaikannya kecil, tetapi arahnya benar dan tidak perlu uang tambahan.</p></div>
+    <div><h3>Laba kotor 29 Juni sampai 29 November, juta rupiah</h3><div id="pilihan"></div></div>
+  </div>
+  <div class="dua balik">
+    <div><h3>Laba kotor menurut modal yang disimpan di rak, juta rupiah</h3><div id="kurva"></div></div>
+    <div><h2>Berapa stok yang layak ditambah</h2><p>Menambah sekitar Rp250 juta stok pada barang yang tepat menaikkan laba sekitar Rp71 juta dalam lima bulan. Setelah itu garisnya mendatar: Rp200 juta berikutnya hanya memberi Rp17 juta.</p><p>Usulan saya: tata ulang dulu dengan modal yang ada, ukur satu triwulan, lalu ajukan tambahan Rp250 juta.</p></div>
+  </div>
+</section>
+<section id="stok">
+  <h1>Barang yang menghentikan unit tidak boleh diperlakukan sama dengan filter</h1>
+  <p class="lead">Aturan lama memesan semua barang saat sisa stok 21 hari. Kerangka bawah perlu sampai 38 hari untuk datang. Geser modal untuk melihat batas pesan yang baru.</p>
+  <div class="alat"><label for="modal">Modal di rak <output id="oModal"></output></label><input type="range" id="modal" min="0" max="8" step="1"><div id="grup" class="pilih"></div></div>
+  <div class="gulir"><table id="tStok"></table></div>
+</section>
+<section id="tawar">
+  <h1>Sampai mana harga boleh turun</h1>
+  <p class="lead">Dipakai sebelum menjawab permintaan diskon. Ubah angkanya, lalu lihat sisa laba dan tawaran lain yang lebih murah bagi perusahaan.</p>
+  <div class="dua atas"><form id="fTawar"></form><div id="hTawar" aria-live="polite"></div></div>
+</section>
+<section id="pelanggan">
+  <h1>Pelanggan dengan unit terbanyak baru membeli seperlima kebutuhannya</h1>
+  <p class="lead">Perkiraan belanja dihitung dari jumlah unit, jam kerja, dan biaya suku cadang per jam. Kunjungan dibagi menurut belanja yang belum masuk dan lama perjalanan.</p>
+  <div class="gulir"><table id="tPel"></table></div>
+  <div class="dua atas"><div><h2>Sepuluh peluang teratas</h2><div class="gulir"><table id="tPeluang"></table></div></div><div><h2>Keluhan yang paling sering</h2><div class="gulir"><table id="tKel"></table></div><p class="kecil">Batas penyelesaian 3 hari, garansi komponen 7 hari.</p></div></div>
+</section>
+<section id="dibuat">
+  <h1>Cara dibuat</h1>
+  <p class="lead">Distributor, site, pelanggan, barang, harga, dan seluruh data di sini fiktif. Yang nyata adalah cara menghitungnya.</p>
+  <div class="dua atas"><div><h2>Langkahnya</h2><p>Permintaan harian 329 hari dibuat dengan Python. Aturan stok dihitung hanya dari 25 minggu pertama, lalu diuji pada 22 minggu berikutnya, supaya hasilnya tidak dinilai dari data yang sudah dilihat.</p><p>Permintaan yang gagal dijual ikut dicatat. Tanpa catatan itu, rak kosong tidak akan pernah muncul di laporan penjualan.</p><h2>Anggapan yang paling menentukan</h2><p>Bila barang yang menghentikan unit kosong, 82% pembeli mencari ke tempat lain. Untuk barang lain 40%. Biaya menyimpan stok 20% per tahun. Semua anggapan ada di <code>python/asumsi.py</code>.</p></div>
+  <div><h2>Berkas</h2><ul><li><a href="files/buku-kerja-site.xlsx">Buku kerja Excel</a>, 9 lembar dan 5.493 rumus: target, batas pesan ulang, harga terendah, peluang, pelanggan, keluhan</li><li><a href="https://github.com/lesaullianachmadargito/site-parts-sales">Kode sumber</a>: simulasi Python, SQL, dan pembuat Excel</li></ul><p>Dua belas angka utama dihitung dua kali, dengan Excel dan SQL, dan hasilnya sama.</p><p>Dibuat oleh Les' Aullian Achmad Argito, Desember 2026. <a href="https://lesaullianachmadargito.github.io/">Portofolio lain</a></p></div></div>
+</section>
+</main>
+<div id="tip" role="status"></div>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+nomor,pelanggan,kebutuhan,nilai_juta,tahap,peluang,perkiraan_tutup,kontak_terakhir
+PL-01,P01,Paket servis berkala,300,Menunggu pesanan resmi,0.9,2027-01-07,2026-11-27
+PL-02,P06,Remanufaktur komponen,145,Kebutuhan disepakati,0.25,2027-01-29,2026-11-21
+PL-03,P03,Paket pelat aus vessel,355,Kebutuhan disepakati,0.25,2027-01-07,2026-11-09
+PL-04,P07,Menara lampu,410,Kebutuhan disepakati,0.25,2026-12-09,2026-11-11
+PL-05,P05,Paket pelat aus vessel,370,Kebutuhan disepakati,0.25,2027-01-10,2026-11-19
+PL-06,P03,Remanufaktur komponen,615,Negosiasi,0.7,2026-12-30,2026-11-17
+PL-07,P02,Paket servis berkala,200,Kebutuhan disepakati,0.25,2027-01-14,2026-11-18
+PL-08,P03,Remanufaktur komponen,475,Kebutuhan disepakati,0.25,2026-12-17,2026-11-21
+PL-09,P04,Paket servis berkala,215,Kebutuhan disepakati,0.25,2027-01-07,2026-11-26
+PL-10,P03,Paket pelat aus vessel,275,Penawaran dikirim,0.45,2027-02-01,2026-11-24
+PL-11,P01,Paket pelat aus vessel,430,Kebutuhan disepakati,0.25,2027-01-15,2026-11-24
+PL-12,P08,Menara lampu,240,Negosiasi,0.7,2026-12-22,2026-11-23
+PL-13,P04,Paket servis berkala,200,Penawaran dikirim,0.45,2026-12-31,2026-11-07
+PL-14,P06,Remanufaktur komponen,505,Negosiasi,0.7,2027-02-20,2026-11-24
+PL-15,P01,Remanufaktur komponen,470,Negosiasi,0.7,2026-12-20,2026-11-21
+PL-16,P04,Selang hidrolik di lokasi,165,Penawaran dikirim,0.45,2027-02-23,2026-11-13
+PL-17,P06,Remanufaktur komponen,585,Penawaran dikirim,0.45,2027-02-07,2026-11-17
+PL-18,P06,Kontrak suku cadang 6 bulan,1280,Kunjungan awal,0.1,2026-12-25,2026-11-19
+PL-19,P03,Paket servis berkala,105,Penawaran dikirim,0.45,2027-02-16,2026-11-14
+PL-20,P02,Selang hidrolik di lokasi,165,Negosiasi,0.7,2026-12-18,2026-10-30
+PL-21,P08,Paket servis berkala,255,Negosiasi,0.7,2027-01-24,2026-11-27
+PL-22,P04,Paket pelat aus vessel,265,Penawaran dikirim,0.45,2027-02-25,2026-11-10
+PL-23,P07,Menara lampu,260,Penawaran dikirim,0.45,2027-02-05,2026-11-13
+PL-24,P01,Selang hidrolik di lokasi,90,Kunjungan awal,0.1,2026-12-17,2026-11-26
+PL-25,P06,Paket pelat aus vessel,255,Kebutuhan disepakati,0.25,2027-01-07,2026-11-29
+PL-26,P06,Remanufaktur komponen,605,Kebutuhan disepakati,0.25,2027-02-24,2026-11-10
+PL-27,P01,Paket pelat aus vessel,450,Kebutuhan disepakati,0.25,2027-02-05,2026-11-17
+PL-28,P02,Paket servis berkala,170,Kunjungan awal,0.1,2026-12-12,2026-11-18
+PL-29,P04,Paket pelat aus vessel,335,Negosiasi,0.7,2027-02-24,2026-11-02
+PL-30,P08,Menara lampu,340,Kunjungan awal,0.1,2027-01-06,2026-11-13
+PL-31,P08,Selang hidrolik di lokasi,125,Kebutuhan disepakati,0.25,2027-02-03,2026-11-09
+PL-32,P04,Kontrak suku cadang 6 bulan,945,Kunjungan awal,0.1,2027-02-11,2026-11-08
+PL-33,P03,Paket servis berkala,300,Menunggu pesanan resmi,0.9,2027-02-21,2026-11-05
+PL-34,P08,Selang hidrolik di lokasi,110,Kebutuhan disepakati,0.25,2026-12-29,2026-11-20

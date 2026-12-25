@@ -1,0 +1,75 @@
+nomor,tanggal,pelanggan,sebab,hari_selesai,batas_hari
+KL-01,2026-01-13,P07,Barang terlambat datang,3,3
+KL-02,2026-01-17,P03,Garansi komponen,9,7
+KL-03,2026-01-18,P02,Tagihan tidak cocok,2,3
+KL-04,2026-01-23,P05,Barang tidak sesuai pesanan,2,3
+KL-05,2026-01-26,P03,Barang terlambat datang,5,3
+KL-06,2026-02-05,P06,Barang terlambat datang,2,3
+KL-07,2026-02-06,P05,Tagihan tidak cocok,6,3
+KL-08,2026-02-08,P03,Barang terlambat datang,4,3
+KL-09,2026-02-09,P01,Penawaran lama dijawab,5,3
+KL-10,2026-02-10,P06,Penawaran lama dijawab,4,3
+KL-11,2026-02-11,P05,Barang tidak sesuai pesanan,5,3
+KL-12,2026-02-18,P02,Penawaran lama dijawab,2,3
+KL-13,2026-02-22,P04,Garansi komponen,6,7
+KL-14,2026-02-25,P04,Barang tidak sesuai pesanan,9,3
+KL-15,2026-02-27,P05,Penawaran lama dijawab,3,3
+KL-16,2026-02-28,P02,Garansi komponen,8,7
+KL-17,2026-03-03,P04,Penawaran lama dijawab,6,3
+KL-18,2026-03-06,P02,Garansi komponen,5,7
+KL-19,2026-03-10,P07,Barang terlambat datang,1,3
+KL-20,2026-03-10,P03,Barang tidak sesuai pesanan,4,3
+KL-21,2026-03-19,P01,Penawaran lama dijawab,2,3
+KL-22,2026-03-20,P02,Penawaran lama dijawab,4,3
+KL-23,2026-03-20,P05,Penawaran lama dijawab,2,3
+KL-24,2026-03-26,P05,Tagihan tidak cocok,7,3
+KL-25,2026-04-03,P08,Barang terlambat datang,4,3
+KL-26,2026-04-07,P03,Tagihan tidak cocok,2,3
+KL-27,2026-04-12,P04,Tagihan tidak cocok,5,3
+KL-28,2026-04-20,P05,Garansi komponen,11,7
+KL-29,2026-04-24,P05,Garansi komponen,7,7
+KL-30,2026-04-25,P04,Barang tidak sesuai pesanan,3,3
+KL-31,2026-04-28,P04,Barang tidak sesuai pesanan,7,3
+KL-32,2026-04-29,P01,Tagihan tidak cocok,3,3
+KL-33,2026-04-30,P01,Barang tidak sesuai pesanan,2,3
+KL-34,2026-05-02,P07,Barang terlambat datang,7,3
+KL-35,2026-05-08,P02,Barang tidak sesuai pesanan,5,3
+KL-36,2026-05-12,P03,Penawaran lama dijawab,2,3
+KL-37,2026-05-16,P04,Garansi komponen,2,7
+KL-38,2026-06-01,P04,Barang terlambat datang,4,3
+KL-39,2026-06-11,P06,Penawaran lama dijawab,2,3
+KL-40,2026-06-11,P08,Penawaran lama dijawab,3,3
+KL-41,2026-06-14,P04,Barang terlambat datang,4,3
+KL-42,2026-06-18,P07,Barang terlambat datang,13,3
+KL-43,2026-06-23,P02,Barang tidak sesuai pesanan,3,3
+KL-44,2026-06-26,P06,Penawaran lama dijawab,1,3
+KL-45,2026-06-30,P01,Garansi komponen,12,7
+KL-46,2026-07-01,P06,Barang terlambat datang,4,3
+KL-47,2026-07-19,P02,Penawaran lama dijawab,1,3
+KL-48,2026-07-23,P05,Penawaran lama dijawab,3,3
+KL-49,2026-08-05,P03,Garansi komponen,1,7
+KL-50,2026-08-13,P03,Barang terlambat datang,2,3
+KL-51,2026-08-17,P02,Barang tidak sesuai pesanan,6,3
+KL-52,2026-08-17,P04,Garansi komponen,6,7
+KL-53,2026-08-19,P02,Barang tidak sesuai pesanan,1,3
+KL-54,2026-08-30,P02,Penawaran lama dijawab,2,3
+KL-55,2026-09-01,P01,Barang tidak sesuai pesanan,3,3
+KL-56,2026-09-05,P06,Barang terlambat datang,2,3
+KL-57,2026-09-11,P05,Barang terlambat datang,4,3
+KL-58,2026-09-14,P03,Barang terlambat datang,3,3
+KL-59,2026-09-18,P01,Barang terlambat datang,4,3
+KL-60,2026-09-23,P01,Penawaran lama dijawab,6,3
+KL-61,2026-09-25,P03,Penawaran lama dijawab,4,3
+KL-62,2026-09-26,P02,Barang terlambat datang,9,3
+KL-63,2026-10-02,P08,Barang terlambat datang,8,3
+KL-64,2026-10-04,P05,Penawaran lama dijawab,5,3
+KL-65,2026-10-05,P04,Garansi komponen,4,7
+KL-66,2026-10-08,P03,Barang terlambat datang,2,3
+KL-67,2026-10-09,P01,Barang tidak sesuai pesanan,4,3
+KL-68,2026-10-25,P05,Penawaran lama dijawab,3,3
+KL-69,2026-10-26,P06,Barang tidak sesuai pesanan,2,3
+KL-70,2026-11-03,P01,Barang tidak sesuai pesanan,5,3
+KL-71,2026-11-04,P06,Barang terlambat datang,1,3
+KL-72,2026-11-13,P06,Barang terlambat datang,4,3
+KL-73,2026-11-20,P04,Barang terlambat datang,8,3
+KL-74,2026-11-26,P03,Barang terlambat datang,3,3

@@ -1,0 +1,65 @@
+kode,kelompok,harga_juta,modal_juta,waktu_kirim_hari,menghentikan_unit,pakai_per_hari,simpangan_harian,kelas,pesan_sekarang,isi_sekarang,pesan_usulan,isi_usulan
+H01,Selang dan sambungan hidrolik,1.81,1.282,12,1,0.9029,1.4291,A,19,41,16,27
+H02,Selang dan sambungan hidrolik,2.79,1.886,12,1,0.6171,1.138,A,13,28,12,20
+H03,Selang dan sambungan hidrolik,1.48,0.986,15,1,0.3657,1.0017,B,8,17,10,17
+H04,Selang dan sambungan hidrolik,2.03,1.446,9,1,0.3086,0.9202,B,7,14,6,12
+H05,Selang dan sambungan hidrolik,2.36,1.621,13,1,0.8971,1.5165,A,19,41,18,29
+H06,Selang dan sambungan hidrolik,0.6,0.4,8,0,0.2857,0.6853,C,6,13,5,15
+H07,Selang dan sambungan hidrolik,1.93,1.361,13,1,0.4114,0.9234,A,9,19,9,14
+H08,Selang dan sambungan hidrolik,1.76,1.212,8,0,0.3771,0.9682,B,8,17,6,13
+H09,Selang dan sambungan hidrolik,1.49,1.028,13,1,0.5657,1.1572,A,12,26,12,19
+H10,Selang dan sambungan hidrolik,2.07,1.432,14,0,0.5829,1.1709,A,13,27,11,18
+H11,Selang dan sambungan hidrolik,3.07,2.212,15,1,1.12,1.6162,A,24,51,23,37
+H12,Selang dan sambungan hidrolik,1.8,1.26,16,1,0.28,0.821,B,6,13,8,14
+F01,Filter dan pelumasan,0.18,0.136,8,0,1.0114,1.4816,C,22,46,11,44
+F02,Filter dan pelumasan,0.35,0.258,14,0,2.36,2.3419,A,50,107,37,66
+F03,Filter dan pelumasan,0.52,0.399,7,0,0.7429,1.2672,C,16,34,8,32
+F04,Filter dan pelumasan,0.74,0.575,8,0,0.6171,1.1777,B,13,28,7,19
+F05,Filter dan pelumasan,0.74,0.571,12,1,0.4057,0.9948,C,9,19,8,21
+F06,Filter dan pelumasan,0.31,0.234,11,1,1.0171,1.2975,C,22,46,16,49
+F07,Filter dan pelumasan,0.26,0.192,14,0,1.7257,2.0801,B,37,78,28,60
+F08,Filter dan pelumasan,0.23,0.176,8,0,1.3657,1.7528,C,29,62,15,59
+F09,Filter dan pelumasan,0.22,0.164,13,0,0.9771,1.5122,C,21,44,16,48
+F10,Filter dan pelumasan,0.37,0.286,12,0,2.5143,2.6714,A,53,114,34,65
+F11,Filter dan pelumasan,0.21,0.165,11,0,1.2171,1.6605,C,26,55,16,55
+F12,Filter dan pelumasan,0.71,0.549,13,0,1.32,1.9828,A,28,60,20,36
+G01,Gigi bucket dan pelat aus,5.57,3.955,19,1,0.5371,1.2399,A,12,25,15,22
+G02,Gigi bucket dan pelat aus,2.83,2.018,27,0,0.5029,1.0714,A,11,23,14,21
+G03,Gigi bucket dan pelat aus,4.79,3.435,26,1,0.4286,0.8738,A,9,20,14,20
+G04,Gigi bucket dan pelat aus,1.43,1.076,14,1,0.6857,1.2217,A,15,31,14,23
+G05,Gigi bucket dan pelat aus,0.97,0.682,18,0,0.2514,0.7387,C,6,12,6,15
+G06,Gigi bucket dan pelat aus,1.46,1.054,21,0,1.2286,1.6624,A,26,56,28,43
+G07,Gigi bucket dan pelat aus,1.26,0.93,30,1,0.5086,1.1289,B,11,23,18,28
+G08,Gigi bucket dan pelat aus,5.08,3.574,20,0,0.5143,0.9214,A,11,24,12,19
+G09,Gigi bucket dan pelat aus,3.2,2.382,15,0,0.3714,1.0528,A,8,17,7,12
+G10,Gigi bucket dan pelat aus,1.79,1.355,24,0,0.3829,0.9077,B,9,18,10,17
+G11,Gigi bucket dan pelat aus,2.46,1.83,29,0,0.4971,1.0107,A,11,23,15,21
+G12,Gigi bucket dan pelat aus,1.4,1.05,25,0,0.3486,0.94,B,8,16,9,16
+K01,Kerangka bawah,6.93,5.513,33,1,0.0229,0.1843,C,1,2,1,2
+K02,Kerangka bawah,20.54,15.952,38,1,0.0686,0.3489,A,2,4,3,4
+K03,Kerangka bawah,37.76,29.891,38,1,0.0229,0.2386,A,1,2,1,2
+K04,Kerangka bawah,7.47,6.028,25,1,0.0686,0.4496,B,2,4,3,5
+K05,Kerangka bawah,19.43,14.572,32,1,0.08,0.4477,A,2,4,4,5
+K06,Kerangka bawah,22.21,16.87,31,1,0.0743,0.4155,A,2,4,3,4
+K07,Kerangka bawah,6.89,5.571,32,0,0.0743,0.3868,B,2,4,2,4
+K08,Kerangka bawah,6.22,4.973,26,0,0.1143,0.4777,A,3,6,3,5
+K09,Kerangka bawah,18.59,14.788,32,1,0.0343,0.3373,B,1,2,2,3
+L01,Kelistrikan dan lampu,0.34,0.234,14,0,0.6343,1.2144,C,14,29,12,33
+L02,Kelistrikan dan lampu,0.29,0.201,24,1,0.6286,1.1469,C,14,29,19,40
+L03,Kelistrikan dan lampu,0.27,0.174,17,0,0.1657,0.626,C,4,8,5,11
+L04,Kelistrikan dan lampu,0.46,0.311,20,1,0.4229,0.955,C,9,20,12,26
+L05,Kelistrikan dan lampu,0.3,0.2,11,0,0.2343,0.6669,C,5,11,5,13
+L06,Kelistrikan dan lampu,0.49,0.334,17,0,0.2057,0.7603,C,5,10,5,12
+L07,Kelistrikan dan lampu,3.56,2.363,21,0,0.1257,0.4868,B,3,6,4,7
+L08,Kelistrikan dan lampu,2.0,1.296,22,0,0.2686,0.7819,B,6,13,8,13
+L09,Kelistrikan dan lampu,0.9,0.596,23,0,0.16,0.4518,C,4,8,5,11
+L10,Kelistrikan dan lampu,3.42,2.25,19,1,0.3771,0.7919,A,8,17,11,16
+V01,Komponen vessel dan trailer,1.93,1.344,40,1,0.12,0.5056,C,3,6,6,10
+V02,Komponen vessel dan trailer,13.07,9.103,18,1,0.2,0.6065,A,5,9,6,9
+V03,Komponen vessel dan trailer,12.24,8.465,28,0,0.24,0.6862,A,6,11,8,11
+V04,Komponen vessel dan trailer,10.36,7.441,26,0,0.0629,0.4174,B,2,3,2,4
+V05,Komponen vessel dan trailer,2.71,1.974,29,0,0.0629,0.3061,C,2,3,2,5
+V06,Komponen vessel dan trailer,2.16,1.5,24,0,0.2114,0.666,B,5,10,6,10
+V07,Komponen vessel dan trailer,8.76,6.404,40,0,0.0343,0.2604,C,1,2,1,3
+V08,Komponen vessel dan trailer,5.33,3.991,28,1,0.1143,0.4402,B,3,6,5,8
+V09,Komponen vessel dan trailer,4.84,3.445,22,1,0.0914,0.4827,B,2,5,4,6
